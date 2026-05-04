@@ -8,4 +8,4 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
-      - run: docker build -t myapp .
+      - run: docker build -t k8s-demo-app:v1 .
